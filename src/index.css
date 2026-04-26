@@ -1,0 +1,23 @@
+/* Global Styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background;
+  @apply text-foreground;
+  font-family: 'Open Sans', sans-serif;
+}
+
+button {
+  @apply transition-all duration-200;
+}
+
+button:hover {
+  @apply bg-primary;
+  @apply text-white;
+}
+
+button:focus-visible {
+  @apply ring-2 ring-primary;
+}

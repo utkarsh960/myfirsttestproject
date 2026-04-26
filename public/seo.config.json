@@ -1,0 +1,18 @@
+{
+  "site_name": "react website/e-commerce",
+  "site_description": "A marketing site for IT Cosmetics products, targeting potential customers and users who want to learn more about the products and make purchases online.",
+  "site_url": "https://yourdomain.com",
+  "site_language": "en",
+  "project_type": "landing",
+  "framework": "react",
+  "favicon_url": "/favicon.ico",
+  "og_image": "/og-image.png",
+  "theme_color": "#3B82F6",
+  "allow_ai_crawlers": true,
+  "pwa_enabled": false,
+  "analytics_enabled": false,
+  "analytics_id": "",
+  "twitter_handle": "",
+  "seo_phase": 1,
+  "_note": "Edit this file to customise SEO. Run 'Go Live SEO' to upgrade to Phase 2."
+}
